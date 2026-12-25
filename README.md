@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # PantryMate
 
 A responsive React, TypeScript, and Vite pantry website.
@@ -27,3 +28,6 @@ Without Supabase configuration, PantryMate remains available as a local preview;
 npm run build
 npm run lint
 ```
+=======
+# PantryMate
+>>>>>>> 6c5f70e0eddb93eecfe434b7641656ac815c44a8
